@@ -1,0 +1,24 @@
+/* Khung chứa */
+.container {
+    width: 400px;
+    height: 300px;
+    border: 2px solid #000;
+
+    display: flex;               /* bật flexbox */
+    justify-content: center;     /* căn giữa theo trục chính (ngang) */
+    align-items: center;         /* căn giữa theo trục chéo (dọc) */
+}
+
+/* Ô màu xanh */
+.centered {
+    width: 120px;
+    height: 120px;
+    background-color: #4a90e2;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+
+    display: flex;               /* để chữ nằm giữa ô */
+    justify-content: center;
+    align-items: center;
+}
